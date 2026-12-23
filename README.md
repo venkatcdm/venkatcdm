@@ -21,7 +21,7 @@
 |---|---|---|
 | [**OpsMind**](https://github.com/venkatcdm/OpsMind) | Production-style RAG assistant: grounded answers with citations, a relevance gate, Redis caching, Prometheus/Grafana monitoring and a 22-case eval gate in CI | FastAPI · Qdrant · Redis · Docker · GitHub Actions |
 | [**AI Interview Coach**](https://github.com/venkatcdm/InterviewAI) | Resume-aware mock interviews with voice answers (Whisper), rubric scoring and a progress dashboard | Streamlit · Llama 3.3 70B · Supabase |
-| [**FinEdge Evals**](https://github.com/venkatcdm/FinEdge_Evals) | Evaluation framework for AI invoice extraction with weighted, threshold-aware field scoring | Python · fuzzy matching |
+| [**gt Evals**](https://github.com/venkatcdm/FinEdge_Evals) | Evaluation framework for AI invoice extraction with weighted, threshold-aware field scoring | Python · fuzzy matching |
 | [**Adversarial Text Detection**](https://github.com/venkatcdm/Adversarial-Attack-Detection-on-Text) | Detects adversarially perturbed text that's designed to fool NLP classifiers | Transformers · TextAttack |
 | [**Device Failure Prediction**](https://github.com/venkatcdm/Device-Failure-Prediction-using-MLP) | Predictive maintenance on NASA turbofan data, 98.7% accuracy | scikit-learn · Streamlit |
 | [**Breast Cancer Diagnosis**](https://github.com/venkatcdm/cancer-final) | Flask app for tumour classification, 97.4% accuracy, ROC AUC 0.997 | Flask · scikit-learn |
